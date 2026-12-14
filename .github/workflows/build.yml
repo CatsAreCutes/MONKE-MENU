@@ -9,6 +9,7 @@ on:
       - "include/**"
       - "CMakeLists.txt"
       - "mod.json"
+      - ".github/scripts/**"
       - ".github/workflows/build.yml"
 
 jobs:
@@ -35,8 +36,12 @@ jobs:
           cp mod.json package/mod.json
           cd package
           zip -r ../MONKE-MENU.qmod mod.json libs
+          cd ..
+      - name: Validate QMOD archive and ARM64 library
+        run: python3 .github/scripts/validate_qmod.py MONKE-MENU.qmod
       - name: Upload QMOD artifact
         uses: actions/upload-artifact@v4
         with:
           name: MONKE-MENU-Quest-QMOD
           path: MONKE-MENU.qmod
+          if-no-files-found: error
