@@ -1,0 +1,5 @@
+{
+  "info": {"name": "MONKE MENU", "id": "monke-menu", "version": "0.1.0", "additionalData": {"overrideSoName": "libmonke-menu.so", "cmake": true}},
+  "workspace": {"qmodOutput": "./MONKE-MENU.qmod", "qmodIncludeDirs": ["./build", "./libs"]},
+  "dependencies": []
+}
