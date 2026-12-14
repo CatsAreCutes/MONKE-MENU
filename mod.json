@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Lauriethefish/QuestPatcher.QMod/main/QuestPatcher.QMod/Resources/qmod.schema.json",
+  "_QPVersion": "0.1.1",
+  "name": "MONKE MENU",
+  "id": "monke-menu",
+  "author": "CatsAreCutes",
+  "version": "0.1.0",
+  "packageId": "com.AnotherAxiom.GorillaTag",
+  "packageVersion": "*",
+  "description": "Cosmetic and settings menu prototype for Gorilla Tag on Quest.",
+  "dependencies": [],
+  "modFiles": ["libs/libmonke-menu.so"],
+  "libraryFiles": [],
+  "fileCopies": []
+}
