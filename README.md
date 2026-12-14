@@ -1,6 +1,6 @@
 # MONKE MENU — Quest Mod Project
 
-**Status:** interactive UI preview + native starter. Not an installable QMOD yet.
+**Status:** QuestLoader lifecycle starter + interactive browser preview. The in-game menu is not finished yet.
 
 MONKE MENU is being developed as a cosmetic/settings interface for Gorilla Tag on standalone Quest.
 
@@ -15,8 +15,9 @@ Open [preview/index.html](preview/index.html) in a browser. Use the tabs, switch
 
 This project intentionally excludes anti-reporting, moderation evasion, collision bypasses, teleport cheats, and gameplay advantages.
 
-## Native mod status
-See [docs/NATIVE_MOD_STATUS.md](docs/NATIVE_MOD_STATUS.md). The native library is only a starter until the current Gorilla Tag Quest loader, IL2CPP bindings, and QMOD packaging are verified and tested on-device.
+## Native Quest status
+The native library now exports QuestLoader's `setup`, `init`, and `load` lifecycle functions. The GitHub Actions workflow has been changed to compile an Android ARM64 library and package a QMOD artifact.
 
-## Build
-The current GitHub Actions workflow is a scaffold, not a native build. Do not install or distribute the starter as a finished mod.
+**Important:** the native callbacks currently log that the module loaded. They do not yet create an in-game Unity menu, handle controller input, or apply cosmetic effects. See [docs/NATIVE_MOD_STATUS.md](docs/NATIVE_MOD_STATUS.md).
+
+Do not treat the project as an installable, tested release until the Android build succeeds and the mod is verified on the target Quest and Gorilla Tag version.
